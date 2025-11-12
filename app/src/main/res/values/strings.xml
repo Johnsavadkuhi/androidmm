@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="signup">ثبت‌نام</string>
+    <string name="profileImage">عکس پروفایل</string>
+    <string name="selectImage">انتخاب عکس</string>
+    <string name="name">نام و نام خانوادگی</string>
+    <string name="register">ثبت‌نام</string>
+    <string name="username">نام کاربری</string>
+
+</resources>
