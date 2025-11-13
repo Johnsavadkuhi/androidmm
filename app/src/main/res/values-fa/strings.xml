@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">برنامه من</string>
+    <string name="login">ورود</string>
+    <string name="country_code">کد کشور</string>
+    <string name="phone_number">شماره تلفن</string>
+    <string name="enter_phone_number">شماره تلفن خود را وارد کنید</string>
+    <string name="login_button">ورود</string>
+    <string name="login_info">قبل از آپلود مخاطبین باید وارد شوید</string>
+    <string name="permission_required">برای خواندن مخاطبین نیاز به مجوز دارید</string>
+    <string name="grant_permission">اعطای مجوز</string>
+    <string name="logged_in_as">وارد شده به عنوان</string>
+    <string name="total_contacts">تعداد مخاطبین: %d</string>
+    <string name="upload_contacts">آپلود مخاطبین</string>
+    <string name="no_contacts">مخاطبی یافت نشد یا مجوز داده نشد</string>
+    <string name="uploading">در حال آپلود...</string>
+    <string name="upload_success">آپلود موفق! %d مخاطب ارسال شد</string>
+    <string name="upload_failed">آپلود ناموفق: %s</string>
+    <string name="select_country">انتخاب کشور</string>
+</resources>
